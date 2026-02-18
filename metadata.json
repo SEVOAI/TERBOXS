@@ -1,0 +1,8 @@
+{
+  "name": "TERBOX - Premium Movie Streaming",
+  "description": "A high-end cinematic movie streaming platform with a dark theme, red highlights, multi-server support, and a comprehensive admin publishing system integrated with Firebase.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
